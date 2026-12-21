@@ -37,6 +37,6 @@
 		"@rollup/plugin-json": "^6.1.0",
 		"@rollup/plugin-node-resolve": "^16.1.0",
 		"@rollup/plugin-terser": "^1.1.0",
-		"rollup": "^4.70.2"
+		"rollup": "^5.0.2"
 	}
 }
