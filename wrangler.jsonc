@@ -1,5 +1,8 @@
 // Cloudflare Workers 主配置文件，供 Wrangler 本地开发与部署使用。
 {
+  // Worker 名称。
+  "name": "tmdb-proxy",
+
   // Worker 入口文件，当前使用根目录统一部署入口。
   "main": "index.js",
 
@@ -10,6 +13,11 @@
   "compatibility_flags": [
     "nodejs_compat"
   ],
+
+  // 路由、变量由 Cloudflare Dashboard 管理，避免 wrangler deploy 覆盖。
+  "workers_dev": false,
+  "preview_urls": false,
+  "keep_vars": true,
 
   // 可观测性配置，控制日志与追踪的采样和持久化策略。
   "observability": {
